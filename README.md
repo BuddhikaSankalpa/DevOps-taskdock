@@ -29,3 +29,4 @@ The production build is written to `dist/`.
 - `index.html` and `public/favicon.svg`: browser tab details.
 
 Tasks start empty. Saved records are validated when loaded, and invalid or unreadable data falls back to an empty list. If saving fails, the app displays a message and keeps working in memory. Storage is specific to this browser and site address; clearing browser data removes saved tasks.
+Testing Jenkins CI/CD
